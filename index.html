@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <title>LES CODES D'ARTICLE SME AGADIR</title>
+</head>
+<body>
+    <header>
+      <h1>LES CODES D'ARTICLE SME AGADIR</h1>
+      <div style="font-size: 10px; opacity: 0.8; letter-spacing: 2px; margin-top: 5px; font-weight: bold;">DEPOT AGADIR</div>
+    </header>
+    
+    <div class="container">
+        <!-- BOUTON AJOUTER -->
+        <button class="btn-main" onclick="openModal()">Ajouter un article</button>
+        
+        <input type="text" id="search" class="search-box" placeholder="Chercher une référence ou un code..." autocomplete="off">
+        
+        <div id="count" style="margin-bottom: 15px; font-size: 10px; font-weight: 900; color: #94a3b8; text-transform: uppercase; text-align: center;"></div>
+        
+        <div id="list" class="list"></div>
+    </div>
+
+    <!-- MODAL FORMULAIRE -->
+    <div id="modalOverlay" class="modal-overlay" onclick="closeModal()">
+      <div class="modal" onclick="event.stopPropagation()">
+        <h2 id="modalTitle">Nouveau Code</h2>
+        <div class="form-group">
+          <label>Dénomination</label>
+          <input type="text" id="denInput" class="form-input" placeholder="Ex: EMULCAD E5...">
+        </div>
+        <div class="form-group">
+          <label>Code SAP / Article</label>
+          <input type="text" id="codeInput" class="form-input" placeholder="Ex: PFNEXP...">
+        </div>
+        <div class="modal-footer">
+          <button class="btn-save" onclick="saveItem()">Enregistrer</button>
+          <button class="btn-cancel" onclick="closeModal()">Annuler</button>
+        </div>
+      </div>
+    </div>
+
+    <footer style="text-align: center; padding: 40px 20px; color: #cbd5e1; font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.2em;">
+      SME AGADIR LOGISTICS &copy; 2026
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+    

@@ -1,0 +1,15 @@
+{
+  "short_name": "Codes SME",
+  "name": "LES CODES D'ARTICLE SME AGADIR",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1e3a8a",
+  "background_color": "#f8fafc",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1162/1162456.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
